@@ -91,4 +91,4 @@ Schwartz, Yimeng Dou, Yihao Liu, Lianrui Zuo, Adam W. Anderson, and Bennett A. L
 "Neural fields for adaptive white matter microstructural modeling." Accepted to SPIE 
 Medical Imaging: Image Processing, 2027. [https://arxiv.org/abs/2610.36235](https://arxiv.org/abs/2610.36235)
 
-> [2] Adam M. Saunders, Gaurav Rudravaram, Elyssa M. McMaster, Michael E. Kim, Trent Schwartz, Yimeng Dou, Lianrui Zuo, Adam W. Anderson, Bennett A. Landman. "FiberField: Adaptive information theory-guided neural fields for white matter microstructure." In preparation.
+> [2] Adam M. Saunders, Gaurav Rudravaram, Elyssa M. McMaster, Michael E. Kim, Trent Schwartz, Yimeng Dou, Lianrui Zuo, Adam W. Anderson, Bennett A. Landman. "FiberField: Adaptive information theory-guided neural fields for white matter microstructure." Submitted to Medical Image Analysis. [https://arxiv.org/abs/2612.22923](https://arxiv.org/abs/2612.22923)
