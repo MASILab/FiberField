@@ -89,6 +89,6 @@ If you use this code in your research, please see the following papers:
 > [1] Adam M. Saunders, Gaurav Rudravaram, Elyssa M. McMaster, Michael E. Kim, Trent
 Schwartz, Yimeng Dou, Yihao Liu, Lianrui Zuo, Adam W. Anderson, and Bennett A. Landman.
 "Neural fields for adaptive white matter microstructural modeling." Accepted to SPIE 
-Medical Imaging: Image Processing, 2027.
+Medical Imaging: Image Processing, 2027. [https://arxiv.org/abs/2610.36235](https://arxiv.org/abs/2610.36235)
 
 > [2] Adam M. Saunders, Gaurav Rudravaram, Elyssa M. McMaster, Michael E. Kim, Trent Schwartz, Yimeng Dou, Lianrui Zuo, Adam W. Anderson, Bennett A. Landman. "FiberField: Adaptive information theory-guided neural fields for white matter microstructure." In preparation.
